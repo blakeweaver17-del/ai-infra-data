@@ -1,8 +1,8 @@
 {
 "ticker": "AMD",
 "cik": "0000002488",
-"entity": "ADVANCED MICRO DEVICES, INC",
-"fetched_at": "2026-11-21T18:37:45Z",
+"entity": "ADVANCED MICRO DEVICES INC",
+"fetched_at": "2026-11-28T19:28:56Z",
 "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json",
 "items": {
 "revenue": {
