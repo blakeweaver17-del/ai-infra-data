@@ -2,7 +2,7 @@
 "ticker": "EME",
 "cik": "0000105634",
 "entity": "EMCOR Group, Inc.",
-"fetched_at": "2026-11-28T19:28:56Z",
+"fetched_at": "2026-12-05T19:48:34Z",
 "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000105634.json",
 "items": {
 "revenue": {

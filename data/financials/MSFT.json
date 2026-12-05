@@ -2,7 +2,7 @@
 "ticker": "MSFT",
 "cik": "0000789019",
 "entity": "MICROSOFT CORP",
-"fetched_at": "2026-11-28T19:28:56Z",
+"fetched_at": "2026-12-05T19:48:34Z",
 "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
 "items": {
 "revenue": {

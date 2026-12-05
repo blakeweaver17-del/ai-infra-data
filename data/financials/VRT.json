@@ -2,7 +2,7 @@
 "ticker": "VRT",
 "cik": "0001674101",
 "entity": "Vertiv Holdings Co",
-"fetched_at": "2026-11-28T19:28:56Z",
+"fetched_at": "2026-12-05T19:48:34Z",
 "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001674101.json",
 "items": {
 "revenue": {

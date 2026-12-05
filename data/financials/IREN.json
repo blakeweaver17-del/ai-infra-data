@@ -2,7 +2,7 @@
 "ticker": "IREN",
 "cik": "0001878848",
 "entity": "IREN Limited",
-"fetched_at": "2026-11-28T19:28:56Z",
+"fetched_at": "2026-12-05T19:48:34Z",
 "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001878848.json",
 "items": {
 "revenue": {

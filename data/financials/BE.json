@@ -2,7 +2,7 @@
 "ticker": "BE",
 "cik": "0001664703",
 "entity": "BLOOM ENERGY CORPORATION",
-"fetched_at": "2026-11-28T19:28:56Z",
+"fetched_at": "2026-12-05T19:48:34Z",
 "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json",
 "items": {
 "revenue": {

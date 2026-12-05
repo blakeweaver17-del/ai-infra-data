@@ -2,7 +2,7 @@
 "ticker": "AMAT",
 "cik": "0000006951",
 "entity": "APPLIED MATERIALS INC /DE",
-"fetched_at": "2026-11-28T19:28:56Z",
+"fetched_at": "2026-12-05T19:48:34Z",
 "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000006951.json",
 "items": {
 "revenue": {
