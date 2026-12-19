@@ -2,7 +2,7 @@
 "ticker": "NVDA",
 "cik": "0001045810",
 "entity": "NVIDIA CORP",
-"fetched_at": "2026-12-13T03:49:02Z",
+"fetched_at": "2026-12-19T16:27:18Z",
 "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
 "items": {
 "revenue": {

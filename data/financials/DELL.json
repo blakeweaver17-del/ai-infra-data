@@ -2,7 +2,7 @@
 "ticker": "DELL",
 "cik": "0001571996",
 "entity": "Dell Technologies Inc.",
-"fetched_at": "2026-12-13T03:49:02Z",
+"fetched_at": "2026-12-19T16:27:18Z",
 "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json",
 "items": {
 "revenue": {

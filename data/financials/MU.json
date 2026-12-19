@@ -1,8 +1,8 @@
 {
 "ticker": "MU",
 "cik": "0000723125",
-"entity": "Micron Technology,\u00a0Inc.",
-"fetched_at": "2026-12-13T03:49:02Z",
+"entity": "MICRON TECHNOLOGY INC",
+"fetched_at": "2026-12-19T16:27:18Z",
 "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
 "items": {
 "revenue": {
@@ -1338,10 +1338,10 @@
 "end": "2025-11-27",
 "val": 7646000000,
 "unit": "USD",
-"fy": 2026,
+"fy": 2027,
 "fp": "Q1",
 "form": "10-Q",
-"filed": "2025-12-18",
+"filed": "2026-12-18",
 "period": "quarter"
 },
 {
@@ -1398,6 +1398,17 @@
 "form": "10-K",
 "filed": "2026-10-09",
 "period": "year"
+},
+{
+"start": "2026-09-04",
+"end": "2026-12-03",
+"val": 55165000000,
+"unit": "USD",
+"fy": 2027,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2026-12-18",
+"period": "quarter"
 }
 ]
 },
@@ -2608,10 +2619,10 @@
 "end": "2025-11-27",
 "val": 6136000000,
 "unit": "USD",
-"fy": 2026,
+"fy": 2027,
 "fp": "Q1",
 "form": "10-Q",
-"filed": "2025-12-18",
+"filed": "2026-12-18",
 "period": "quarter"
 },
 {
@@ -2668,6 +2679,17 @@
 "form": "10-K",
 "filed": "2026-10-09",
 "period": "year"
+},
+{
+"start": "2026-09-04",
+"end": "2026-12-03",
+"val": 52763000000,
+"unit": "USD",
+"fy": 2027,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2026-12-18",
+"period": "quarter"
 }
 ]
 },
@@ -3878,10 +3900,10 @@
 "end": "2025-11-27",
 "val": 5240000000,
 "unit": "USD",
-"fy": 2026,
+"fy": 2027,
 "fp": "Q1",
 "form": "10-Q",
-"filed": "2025-12-18",
+"filed": "2026-12-18",
 "period": "quarter"
 },
 {
@@ -3938,6 +3960,17 @@
 "form": "10-K",
 "filed": "2026-10-09",
 "period": "year"
+},
+{
+"start": "2026-09-04",
+"end": "2026-12-03",
+"val": 47211000000,
+"unit": "USD",
+"fy": 2027,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2026-12-18",
+"period": "quarter"
 }
 ]
 },
@@ -4554,10 +4587,10 @@
 "end": "2025-11-27",
 "val": 8411000000,
 "unit": "USD",
-"fy": 2026,
+"fy": 2027,
 "fp": "Q1",
 "form": "10-Q",
-"filed": "2025-12-18",
+"filed": "2026-12-18",
 "period": "quarter"
 },
 {
@@ -4592,6 +4625,17 @@
 "form": "10-K",
 "filed": "2026-10-09",
 "period": "year"
+},
+{
+"start": "2026-09-04",
+"end": "2026-12-03",
+"val": 48248000000,
+"unit": "USD",
+"fy": 2027,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2026-12-18",
+"period": "quarter"
 }
 ]
 },
@@ -5329,10 +5373,10 @@
 "end": "2025-11-27",
 "val": 5389000000,
 "unit": "USD",
-"fy": 2026,
+"fy": 2027,
 "fp": "Q1",
 "form": "10-Q",
-"filed": "2025-12-18",
+"filed": "2026-12-18",
 "period": "quarter"
 },
 {
@@ -5367,6 +5411,17 @@
 "form": "10-K",
 "filed": "2026-10-09",
 "period": "year"
+},
+{
+"start": "2026-09-04",
+"end": "2026-12-03",
+"val": 13210000000,
+"unit": "USD",
+"fy": 2027,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2026-12-18",
+"period": "quarter"
 }
 ]
 },
@@ -6148,10 +6203,21 @@
 "end": "2026-09-03",
 "val": 38364000000,
 "unit": "USD",
-"fy": 2026,
-"fp": "FY",
-"form": "10-K",
-"filed": "2026-10-09",
+"fy": 2027,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2026-12-18",
+"period": "instant"
+},
+{
+"start": null,
+"end": "2026-12-03",
+"val": 62493000000,
+"unit": "USD",
+"fy": 2027,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2026-12-18",
 "period": "instant"
 }
 ]
@@ -7401,10 +7467,10 @@
 "end": "2025-11-27",
 "val": 1138000000,
 "unit": "shares",
-"fy": 2026,
+"fy": 2027,
 "fp": "Q1",
 "form": "10-Q",
-"filed": "2025-12-18",
+"filed": "2026-12-18",
 "period": "quarter"
 },
 {
@@ -7461,6 +7527,17 @@
 "form": "10-K",
 "filed": "2026-10-09",
 "period": "year"
+},
+{
+"start": "2026-09-04",
+"end": "2026-12-03",
+"val": 1146000000,
+"unit": "shares",
+"fy": 2027,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2026-12-18",
+"period": "quarter"
 }
 ]
 },
@@ -8180,6 +8257,17 @@
 "fp": "FY",
 "form": "10-K",
 "filed": "2026-10-09",
+"period": "instant"
+},
+{
+"start": null,
+"end": "2026-12-10",
+"val": 1130655076,
+"unit": "shares",
+"fy": 2027,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2026-12-18",
 "period": "instant"
 }
 ]

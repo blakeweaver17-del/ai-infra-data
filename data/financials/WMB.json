@@ -2,7 +2,7 @@
 "ticker": "WMB",
 "cik": "0000107263",
 "entity": "WILLIAMS COMPANIES, INC.",
-"fetched_at": "2026-12-13T03:49:02Z",
+"fetched_at": "2026-12-19T16:27:18Z",
 "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000107263.json",
 "items": {
 "revenue": {

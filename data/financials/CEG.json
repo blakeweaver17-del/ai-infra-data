@@ -2,7 +2,7 @@
 "ticker": "CEG",
 "cik": "0001868275",
 "entity": "CONSTELLATION ENERGY CORPORATION",
-"fetched_at": "2026-12-13T03:49:02Z",
+"fetched_at": "2026-12-19T16:27:18Z",
 "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001868275.json",
 "items": {
 "revenue": {
