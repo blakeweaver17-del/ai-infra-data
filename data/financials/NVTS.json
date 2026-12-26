@@ -2,7 +2,7 @@
 "ticker": "NVTS",
 "cik": "0001821769",
 "entity": "Navitas Semiconductor Corporation",
-"fetched_at": "2026-12-19T16:27:18Z",
+"fetched_at": "2026-12-26T17:15:11Z",
 "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001821769.json",
 "items": {
 "revenue": {

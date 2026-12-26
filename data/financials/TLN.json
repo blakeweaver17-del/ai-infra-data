@@ -2,7 +2,7 @@
 "ticker": "TLN",
 "cik": "0001622536",
 "entity": "Talen Energy Corporation",
-"fetched_at": "2026-12-19T16:27:18Z",
+"fetched_at": "2026-12-26T17:15:11Z",
 "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001622536.json",
 "items": {
 "revenue": {

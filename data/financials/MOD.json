@@ -2,7 +2,7 @@
 "ticker": "MOD",
 "cik": "0000067347",
 "entity": "MODINE MANUFACTURING CO",
-"fetched_at": "2026-12-19T16:27:18Z",
+"fetched_at": "2026-12-26T17:15:11Z",
 "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000067347.json",
 "items": {
 "revenue": {

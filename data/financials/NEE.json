@@ -2,7 +2,7 @@
 "ticker": "NEE",
 "cik": "0000753308",
 "entity": "NEXTERA ENERGY INC",
-"fetched_at": "2026-12-19T16:27:18Z",
+"fetched_at": "2026-12-26T17:15:11Z",
 "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000753308.json",
 "items": {
 "revenue": {

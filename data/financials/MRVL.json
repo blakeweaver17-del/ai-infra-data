@@ -2,7 +2,7 @@
 "ticker": "MRVL",
 "cik": "0001835632",
 "entity": "MARVELL TECHNOLOGY, INC",
-"fetched_at": "2026-12-19T16:27:18Z",
+"fetched_at": "2026-12-26T17:15:11Z",
 "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001835632.json",
 "items": {
 "revenue": {
